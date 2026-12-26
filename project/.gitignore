@@ -1,0 +1,6 @@
+.local/
+out/
+*.p12
+*.jks
+key.xml
+*.apk

@@ -1,0 +1,92 @@
+OK non-target ignored
+OK attach
+JingduBaidu 此百度版本未适配，保持原样
+OK version guard
+JingduBaidu 百度 15.89.0.10 主进程已加载 9 项
+JingduBaidu 小说插件 158900 已加载 35 项
+HOST 10 READER 35
+BIND com.baidu.searchbox.SearchboxApplication.attachBaseContext
+BIND com.baidu.nps.main.manager.Bundle.initBundle
+BIND com.baidu.nps.main.manager.Bundle.getClassloader
+BIND as3.g0.a
+BIND com.baidu.searchbox.feed.model.FeedBaseModel.checkValidate
+BIND com.baidu.searchbox.flowvideo.ad.api.AdListBean.getItems
+BIND com.baidu.searchbox.flowvideo.ad.api.AdListBean.getEshopItems
+BIND com.baidu.searchbox.flowvideo.ad.api.AdListBean.getHbhItems
+BIND com.baidu.searchbox.businessadapter.NovelBusiBookShelfAdapter.shelfHideAd
+BIND com.baidu.searchbox.businessadapter.NovelBusiReaderAdapter.canChapterEndAd
+BIND com.baidu.searchbox.bookreader.api.BBAReaderCoreApi.checkEngine
+BIND com.baidu.searchbox.bookreader.api.BBAReaderCoreApi.commerceDynamicLayoutScreenAd
+BIND com.baidu.searchbox.newreader.story.ReaderManagerCallbackImpl.getLightReaderAdCanShow
+BIND com.baidu.searchbox.newreader.story.ReaderManagerCallbackImpl.getRecentAdTextLinkType
+BIND com.baidu.searchbox.newreader.story.ReaderManagerCallbackImpl.showDownloadAdAwakeMenuView
+BIND com.baidu.searchbox.newreader.story.ReaderManagerCallbackImpl.verticalAdStartForce
+BIND com.baidu.searchbox.novel.ad.inner.controller.ReaderAdViewProcessor.canShowForceAd
+BIND com.baidu.searchbox.newreader.story.ReaderManagerCallbackImpl.onGetReadFlowCouponView
+BIND com.baidu.searchbox.newreader.story.ReaderManagerCallbackImpl.getView
+BIND com.baidu.searchbox.bookreader.storagesp.BBAReaderConfig.bottomBannerAdHeight
+BIND org.geometerplus.android.fbreader.newreader.FBReader.isCurrentBannerShow
+BIND org.geometerplus.android.fbreader.newreader.FBReader.showBottomBannerAdDefault
+BIND org.geometerplus.android.fbreader.newreader.FBReader.showJiliLadderView
+BIND com.baidu.searchbox.reader.litereader.view.newreader.LiteReaderActivity.isCurrentBannerShow
+BIND com.baidu.searchbox.reader.litereader.view.newreader.LiteReaderActivity.showBottomBannerAdDefault
+BIND com.baidu.searchbox.reader.litereader.view.newreader.LiteReaderActivity.showJiliLadderView
+BIND org.geometerplus.android.fbreader.newreader.FBReader.canShowBannerAdPage
+BIND org.geometerplus.android.fbreader.newreader.FBReader.canShowBannerAdPageOld
+BIND org.geometerplus.android.fbreader.newreader.FBReader.showDefaultBottomBannerAd
+BIND org.geometerplus.android.fbreader.newreader.FBReader.showReaderPerformanceAdView
+BIND com.baidu.searchbox.reader.litereader.view.newreader.LiteReaderActivity.showPerformanceAdView
+BIND com.baidu.searchbox.reader.litereader.view.newreader.LiteReaderActivity.showBannerAd
+BIND com.baidu.searchbox.reader.litereader.view.newreader.LiteReaderActivity.showBottomBannerAd
+BIND com.baidu.searchbox.reader.litereader.view.viewholder.OperateBannerViewHolder.showAdBannerView
+BIND com.baidu.searchbox.newreader.novel.shelf.adapter.base.a.insertAd
+BIND com.baidu.searchbox.novel.ad.banner.manager.LightReaderBannerViewProcessor.c
+BIND com.baidu.searchbox.novel.ad.banner.manager.ReaderBannerViewProcessor.c
+BIND com.baidu.searchbox.newreader.story.readflow.f.a
+BIND com.baidu.searchbox.newreader.story.readflow.f.b
+BIND com.baidu.searchbox.reader.view.g.E1
+BIND b0.a.m
+BIND w1.e.e
+BIND com.baidu.searchbox.bookreader.api.BBAReaderCoreApi.commerceSetCommentHeight
+BIND com.baidu.searchbox.bookreader.reader.BBAReaderHeader.c
+BIND com.baidu.searchbox.bookreader.reader.BBAReaderFooter.c
+JingduBaidu 小说 · 正文排版已执行
+JingduBaidu 小说 · 已清除非零广告频率
+OK renderer not skipped
+OK only ad layout args changed
+OK normal view retained
+JingduBaidu 小说 · 悬浮广告隐藏
+OK ad view removed
+JingduBaidu 开屏 · 选择无广告分支
+OK splash
+JingduBaidu 短视频 · 过滤独立广告列表
+OK video
+OK only filter nonempty video ad list getItems
+OK only filter nonempty video ad list getEshopItems
+OK only filter nonempty video ad list getHbhItems
+JingduBaidu 小说 · 书架隐藏广告
+JingduBaidu 小说 · 关闭章末广告位
+OK host bookshelf and chapter slots
+JingduBaidu 小说 · 横幅隐藏
+OK hide banner
+OK normal feed retained
+JingduBaidu 信息流 · 已过滤广告卡片
+OK commercial floor
+OK mode ad
+OK ad layout
+OK native page dimensions and spacing
+JingduBaidu 小说 · 取消章末悬浮条占位
+OK no chapter end strip space
+OK preserve other heights
+JingduBaidu 小说 · 隐藏章末悬浮条
+OK no chapter end overlay
+JingduBaidu 小说 · 隐藏菜单视频推广
+OK menu promo
+OK menu prompt
+OK required view intact
+OK only two video prompt types
+OK other menu items retained
+OK complete signatures
+JingduBaidu 小说插件 158901 已加载 22 项
+OK skip layout and short names for other plugin versions
+PASS

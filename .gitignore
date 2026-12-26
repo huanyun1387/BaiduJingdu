@@ -1,0 +1,16 @@
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/project/
+!/release/
+/release/*
+!/release/BaiduJingdu.apk
+!/release/BaiduJingdu-source.zip
+!/release/SHA256SUMS.txt
+!/release/results-1.2.0.txt
+!/release/说明.md
+*.p12
+*.jks
+*.keystore
+key.xml

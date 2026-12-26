@@ -1,0 +1,5 @@
+* text=auto eol=lf
+release/** -text
+project/tests/results-1.2.0.txt -text
+*.apk binary
+*.zip binary

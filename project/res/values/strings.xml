@@ -1,0 +1,5 @@
+<resources>
+    <string name="name">百度净读</string>
+    <string name="description">百度 15.89.0.10 · 沉浸阅读，淡化上下栏，保留原生分页。过滤小说、书架、开屏、信息流和短视频广告。仅勾选百度，重启百度后生效。</string>
+    <string-array name="scope"><item>com.baidu.searchbox</item></string-array>
+</resources>
