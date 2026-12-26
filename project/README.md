@@ -1,6 +1,8 @@
 # 百度净读 1.2.0
 
-适配百度 **15.89.0.10**，包名 `com.baidu.searchbox`，版本号 `514983168`。模块包名为 `local.jingdu.baidu`。当前手机已安装本版，正常使用时不用再安装。
+适配百度 **15.89.0.10**，包名 `com.baidu.searchbox`，版本号 `514983168`。模块包名为 `local.jingdu.baidu`。
+
+本项目采用 [MIT + NO CLAUDE License 1.0](./LICENSE)（`LicenseRef-MITNC-1.0`）。再分发时请随附完整许可证，保留版权声明与第 2 条限制。
 
 ## 使用和恢复
 
@@ -43,7 +45,7 @@ Windows 上的 PowerShell 7，JDK 17 或更新版本，Android SDK Platform 35 �
 pwsh -File .\build.ps1
 ```
 
-输出为 `out\BaiduJingdu.apk`。脚本默认在 `.local` 新建本地签名密钥，口令由当前 Windows 用户保护。需保留密钥及其口令文件，切勿发布。自建的新密钥无法直接覆盖已有签名不同的模块。此工作区的原始签名材料保存在源码目录以外，后续覆盖更新需复用原签名。
+输出为 `out\BaiduJingdu.apk`。脚本默认在 `.local` 新建本地签名密钥，口令由当前 Windows 用户保护。需保留密钥及其口令文件，切勿发布。覆盖安装时需复用原签名，可通过 `-Local` 指定已有的本地签名目录。
 
 可在独立 Android 模拟器中复核。以下示例中的模拟器序号和原始百度安装包路径按实际情况填写。脚本会核对输入文件及模拟器身份，仅向模拟器的临时目录写入测试文件，结束时清理。测试桥只用于验证，不会编进模块。
 

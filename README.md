@@ -2,7 +2,7 @@
 
 适用于 **百度 15.89.0.10** 的 LSPosed 模块。淡化阅读页上下栏，保留原生分页，过滤小说横幅、插页、刷视频浮窗以及部分开屏、信息流和短视频广告。
 
-**[下载已签名 APK](./release/BaiduJingdu.apk?raw=true)** · [浏览源码](./project/) · [下载源码 ZIP](./release/BaiduJingdu-source.zip?raw=true) · [使用说明](./project/README.md)
+**[下载已签名 APK](https://github.com/huanyun1387/BaiduJingdu/raw/refs/heads/main/release/BaiduJingdu.apk)** · [浏览源码](./project/) · [源码 ZIP](https://github.com/huanyun1387/BaiduJingdu/raw/refs/heads/main/release/BaiduJingdu-source.zip) · [使用说明](./project/README.md) · [MIT + NO CLAUDE](./LICENSE)
 
 ## 安装与恢复
 
@@ -26,8 +26,15 @@ Get-FileHash -Algorithm SHA256 .\release\BaiduJingdu.apk
 | 文件 | 内容 |
 | --- | --- |
 | [BaiduJingdu.apk](./release/BaiduJingdu.apk) | 与实机验证一致的签名安装包 |
-| [BaiduJingdu-source.zip](./release/BaiduJingdu-source.zip) | 项目源码及测试文件的原始归档 |
+| [BaiduJingdu-1.2.0.zip](./release/BaiduJingdu-1.2.0.zip) | 便于分发的完整包，含 APK、许可证、说明与测试记录 |
+| [BaiduJingdu-source.zip](./release/BaiduJingdu-source.zip) | 项目源码、构建脚本、测试文件与许可证 |
 | [SHA256SUMS.txt](./release/SHA256SUMS.txt) | 交付文件的 SHA-256 校验值 |
 | [results-1.2.0.txt](./release/results-1.2.0.txt) | 29 项模拟器检查的输出 |
 
 APK 的 SHA-256 为 `1a093e96fdacb333bc748b2e35edf9f49a69167c3627f4365757b0e64ea5ca9e`。
+
+## 许可证
+
+本项目采用 [MIT + NO CLAUDE License 1.0](./LICENSE)（`LicenseRef-MITNC-1.0`）。该许可在 MIT 式授权基础上排除 Anthropic 及第 2 条定义的相关方。第 2(c) 条保留独立第三方为自身的非 Anthropic 用途选择工具的权利。
+
+再分发时请随附完整许可证，保留版权声明和第 2 条限制。建议使用上面的完整分发包。具体条款以 [LICENSE](./LICENSE) 为准，原版模板见 [the-shop/mitnc 的 MITNC-1.0 存档](https://github.com/the-shop/mitnc/blob/main/versions/MITNC-1.0/LICENSE)。

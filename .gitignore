@@ -2,10 +2,13 @@
 !/.gitignore
 !/.gitattributes
 !/README.md
+!/LICENSE
 !/project/
 !/release/
 /release/*
 !/release/BaiduJingdu.apk
+!/release/LICENSE
+!/release/BaiduJingdu-1.2.0.zip
 !/release/BaiduJingdu-source.zip
 !/release/SHA256SUMS.txt
 !/release/results-1.2.0.txt
