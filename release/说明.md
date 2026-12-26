@@ -1,6 +1,6 @@
 # 百度净读 1.2.0
 
-适配百度 **15.89.0.10**，包名 `com.baidu.searchbox`，版本号 `514983168`。模块包名为 `local.jingdu.baidu`。
+适配百度 **15.89.0.10**，包名 `com.baidu.searchbox`，版本号 `514983168`。分发版模块包名为 `io.github.huanyun1387.baidujingdu`，原本地版为 `local.jingdu.baidu`。两版只启用一个，切换时先停用原模块。
 
 本项目采用 [MIT + NO CLAUDE License 1.0](./LICENSE)（`LicenseRef-MITNC-1.0`）。再分发时请随附完整许可证，保留版权声明与第 2 条限制。
 
@@ -42,10 +42,12 @@
 Windows 上的 PowerShell 7，JDK 17 或更新版本，Android SDK Platform 35 和 Build Tools 35.0.0。将 `ANDROID_HOME` 指向 SDK，确保 JDK 工具在 PATH 内。首次构建会下载并检查 Xposed API 82 的 SHA-256，也可用 `-Api` 指向本地 API 包。
 
 ```powershell
-pwsh -File .\build.ps1
+pwsh -File .\build.ps1 -Lsposed
 ```
 
-输出为 `out\BaiduJingdu.apk`。脚本默认在 `.local` 新建本地签名密钥，口令由当前 Windows 用户保护。需保留密钥及其口令文件，切勿发布。覆盖安装时需复用原签名，可通过 `-Local` 指定已有的本地签名目录。
+分发版输出为 `out\BaiduJingdu-LSPosed.apk`。构建时通过 AAPT2 同步设置清单及资源的包名，保留 Xposed Java 入口，APK 内附带 LICENSE。省略 `-Lsposed` 可构建本地版 `out\BaiduJingdu.apk`。
+
+脚本默认在 `.local` 新建签名密钥，口令由当前 Windows 用户保护。需保留密钥及其口令文件，切勿发布。覆盖安装时需复用相同包名和原签名，可通过 `-SigningDirectory` 指定已有的本地签名目录。
 
 可在独立 Android 模拟器中复核。以下示例中的模拟器序号和原始百度安装包路径按实际情况填写。脚本会核对输入文件及模拟器身份，仅向模拟器的临时目录写入测试文件，结束时清理。测试桥只用于验证，不会编进模块。
 
@@ -59,4 +61,5 @@ pwsh -File .\tests\run-emulator.ps1 -Serial emulator-5554 -BaiduApk '.\百度_15
 | --- | --- |
 | 原始百度 APK | `8ad983b35b18da8bc420a033cd44920c1861002958e00ed7b39d19659f51aa4b` |
 | 内置小说插件 | `5f99186e106d1190b877af52c86b9ce85fac864a15e3deb28c2ee295b2b9bbfc` |
-| 百度净读 1.2.0 | `1a093e96fdacb333bc748b2e35edf9f49a69167c3627f4365757b0e64ea5ca9e` |
+| 百度净读 1.2.0 本地版（实机测试） | `1a093e96fdacb333bc748b2e35edf9f49a69167c3627f4365757b0e64ea5ca9e` |
+| 百度净读 1.2.0 分发版（相同签名证书和执行代码） | `e768c2fd91052d8d2dc84ec783a9b04e37e178daa9aac4a5b8da6cb812e25ce3` |
